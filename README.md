@@ -1,138 +1,133 @@
-<div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Ananthakumar%20S&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Cybersecurity+Student+%7C+Ethical+Hacker&descAlignY=62&descSize=16)
+<!-- PROFILE HEADER -->
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Ethical+Hacker+%7C+Cybersecurity+Enthusiast;AI+Security+%26+Vulnerability+Research;Building+Secure+Systems+One+Line+at+a+Time;Always+Learning%2C+Always+Hacking+(Ethically))](https://git.io/typing-svg)
+<h1 align="center">Hi, I'm Ananthakumar S. 👋</h1>
 
-</div>
+<h3 align="center">
+  Cybersecurity Student | Aspiring DFIR Professional
+</h3>
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00F7A5&center=true&vCenter=true&width=650&lines=Exploring+Digital+Forensics+%26+Incident+Response;Learning+Cybersecurity+%26+AI+Security;Investigating+Digital+Artifacts;Building+Practical+Security+Skills" alt="Typing SVG" />
+</p>
 
-### 💻 About Me
-
-```python
-class Ananthakumar:
-    def __init__(self):
-        self.name = "Ananthakumar S"
-        self.location = "Madurai, Tamil Nadu, India"
-        self.degree = "B.E. Cybersecurity, NPR College of Engineering and Technology"
-        self.role = "Ethical Hacker"
-        self.stack = ["Python", "HTML", "Networking"]
-        self.currentlyLearning = ["Advanced Penetration Testing", "AI Security"]
-        self.funFact = "I find vulnerabilities before attackers do."
-
-    def motto(self):
-        return "Secure today, safe tomorrow."
-
-me = Ananthakumar()
-print(me.motto())
-```
-
-<br clear="right"/>
-
-### 🛠️ Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-
-**Frameworks & Tools**
-
-![Networking](https://img.shields.io/badge/Networking-4B5563?style=flat-square&logo=cisco&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-
-**Cloud & DevOps**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Cybersecurity-00C853?style=for-the-badge&logo=hackthebox&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DFIR-Digital%20Forensics-111827?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI%20Security-6C63FF?style=for-the-badge"/>
+</p>
 
 ---
 
-### 📊 GitHub Stats
+## 🧑‍💻 About Me
 
-<div align="center">
-<a href="https://github.com/ananthakumar18">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ananthakumar18&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-</a>
-<a href="https://github.com/ananthakumar18">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ananthakumar18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-</a>
-</div>
+I'm **Ananthakumar S**, a second-year B.E. Computer Science and Engineering student specializing in Cyber Security at NPR College of Engineering & Technology.
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=ananthakumar18&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10"/>
-</div>
+I'm passionate about understanding how cyber threats work, investigating digital evidence, and strengthening security through practical learning.
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ananthakumar18&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"/>
-</div>
+My primary areas of interest include:
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ananthakumar18&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4"/>
-</div>
+- 🔍 Digital Forensics & Incident Response (DFIR)
+- 🛡️ Cybersecurity & Network Security
+- 🧠 AI Security and Emerging Threats
+- 🦠 Malware Analysis & Digital Artifact Investigation
+- 🌐 Security Research and Threat Analysis
+
+My goal is to develop strong practical skills in cybersecurity through continuous learning, hands-on labs, and real-world-inspired investigations.
 
 ---
 
-### 🚀 Featured Projects
+## 🎯 Current Focus
 
-<div align="center">
-
-| Project | Stack | Highlights |
-|---|---|---|
-| **[Agro-Based Farmer-Customer Application](https://github.com/ananthakumar18)** | Python, Web | Direct farmer-to-consumer sales platform with real-time ordering and secure payments; includes price prediction, demand forecasting, and logistics tracking |
-| **[Bluetooth Firewall System](https://github.com/ananthakumar18)** | Python, Embedded Systems | Bluetooth-based security system that monitors, filters, and blocks unauthorized device connections with real-time scanning and device authentication to prevent bluejacking and unauthorized data access |
-
-</div>
+- Learning Digital Forensics & Incident Response.
+- Exploring network traffic analysis using Wireshark.
+- Practicing cybersecurity fundamentals in Kali Linux.
+- Exploring AI Security and emerging security challenges.
+- Building a foundation in malware and artifact analysis.
 
 ---
 
-### 🏆 Achievements
+## 🛠️ Technical Skills & Tools
 
-<div align="center">
+### Cybersecurity & Investigation
+<p>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cybersecurity-Research-00C853?style=flat-square"/>
+  <img src="https://img.shields.io/badge/DFIR-Learning-222222?style=flat-square"/>
+</p>
 
-| 🎯 | Achievement | Details |
-|---|---|---|
-| 🛡️ | Cybersecurity Focus | Building expertise in AI security and ethical hacking through hands-on projects |
+### Programming & Technologies
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+</p>
 
-*(Add hackathon wins, competition ranks, or certifications here as you earn them!)*
-
-</div>
-
----
-
-### 🎓 Education
-
-<div align="center">
-
-| Degree | Institution | Focus |
-|---|---|---|
-| Bachelor of Engineering | NPR College of Engineering and Technology | Cybersecurity |
-
-</div>
-
-### 📚 Currently Learning
-
-```
-Cybersecurity → AI Security, Advanced Penetration Testing
-Networking    → Wireless Security, Bluetooth Protocols
-Programming   → Python (Security Automation)
-```
-
-### 🌐 Languages
-
-English (Professional) · Tamil (Native) · German (Basic)
-
-### 📫 Connect with Me
-
-📍 Madurai, Tamil Nadu, India &nbsp;|&nbsp; ✉️ spananthakumar18@zohomail.in &nbsp;|&nbsp; 📞 8122471603
+### Exploring Next
+`YARA` · `CyberChef` · `REMnux` · `Malware Analysis` · `AI Security`
 
 ---
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling)
+## 📜 Certifications & Learning
 
-</div>
+- Certified Ethical Hacker (CEH)
+- NPTEL – Software Testing
+- TryHackMe – DFIR: An Introduction
+- TryHackMe – SOC Fundamentals
+- TryHackMe – DNS in Detail
+- IBM SkillsBuild – Exploring Cybersecurity
+
+---
+
+## 🚀 Projects & Practical Work
+
+I use this space to document my cybersecurity learning journey, technical experiments, investigation workflows, and practical projects.
+
+🔹 Network Traffic Analysis  
+🔹 Digital Forensics & Artifact Investigation  
+🔹 Cybersecurity Automation with Python  
+🔹 AI Security Exploration  
+
+*Project repositories and investigation write-ups will be added as they are completed.*
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-00C853?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VISITORS&color=00C853&style=flat-square"/>
+</p>
+
+<h3 align="center">
+  ⚡ Learn. Investigate. Secure. Repeat.
+</h3>
+
+<p align="center">
+  <i>Building knowledge, one investigation at a time.</i>
+</p>
